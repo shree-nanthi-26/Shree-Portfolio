@@ -1,0 +1,19 @@
+PLACEHOLDER RESUME FILE
+
+This is a placeholder file. Please replace this with your actual resume PDF file.
+
+To add your resume:
+1. Create your resume as a PDF file
+2. Name it "resume.pdf" 
+3. Place it in the same directory as index.html
+4. The download link will automatically work
+
+Your resume should include:
+- Personal Information
+- Education Background
+- Technical Skills
+- Project Experience
+- Certifications
+- Contact Information
+
+File should be named: resume.pdf

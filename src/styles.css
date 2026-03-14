@@ -1,0 +1,127 @@
+
+@import 'tailwindcss';
+
+:root {
+  /* Default Dark Theme Palette */
+  --bg-primary: #030014;
+  --bg-secondary: #0F0728;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-glass: rgba(17, 25, 40, 0.75);
+  --bg-navbar: rgba(3, 0, 20, 0.8);
+  
+  --text-primary: #FFFFFF;
+  --text-secondary: #E2E8F0;
+  --text-muted: #94A3B8;
+  
+  --border-color: rgba(255, 255, 255, 0.1);
+  --border-glow: rgba(168, 85, 247, 0.4);
+  
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --card-glow: 0 0 20px rgba(168, 85, 247, 0.15);
+}
+
+@theme {
+  --color-primary: #A855F7;
+  --color-secondary: #EC4899;
+  --color-accent: #38BDF8;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  
+  /* Map CSS variables to Tailwind theme colors */
+  --color-page: var(--bg-primary);
+  --color-surface: var(--bg-secondary);
+  --color-panel: var(--bg-card);
+  --color-glass: var(--bg-glass);
+  --color-nav: var(--bg-navbar);
+  
+  --color-main: var(--text-primary);
+  --color-sub: var(--text-secondary);
+  --color-dim: var(--text-muted);
+  
+  --color-edge: var(--border-color);
+}
+
+body {
+  font-family: var(--font-inter);
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Base custom classes to preserve complex effects */
+.typing-cursor {
+    display: inline-block;
+    width: 3px;
+    background-color: var(--color-accent);
+    animation: blink 0.7s infinite;
+    margin-left: 2px;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+@keyframes spin-slow {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes float-gentle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes pulse-ring {
+    0% { transform: scale(0.95); opacity: 0.5; }
+    100% { transform: scale(1.05); opacity: 0.8; }
+}
+
+.cursor {
+    width: 8px;
+    height: 8px;
+    background: var(--color-accent);
+    border-radius: 50%;
+    position: fixed;
+    top: -20px;
+    left: -20px;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease;
+}
+
+.cursor-follower {
+    width: 30px;
+    height: 30px;
+    border: 2px solid var(--color-primary);
+    border-radius: 50%;
+    position: fixed;
+    top: -20px;
+    left: -20px;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease, width 0.3s ease, height 0.3s ease, background 0.3s ease;
+}
+
+body:hover .cursor,
+body:hover .cursor-follower {
+    opacity: 1;
+}
+
+@media (pointer: coarse) {
+    .cursor, .cursor-follower {
+        display: none !important;
+    }
+}
+
+
+
+@layer utilities {
+    .text-shadow-sm {
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    }
+}
+

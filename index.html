@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shree Nantheeshwaran S - Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Shree Nantheeshwaran S, a software systems student and developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+  <div class="ambient-light"></div>
+  <!-- Navigation -->
+  <nav
+    class="fixed top-0 w-full bg-nav backdrop-blur-[16px] border-b border-edge z-[1000] transition-all duration-500 py-0 shadow-lg">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-10 flex justify-between items-center h-[80px]">
+      <div class="nav-logo">
+        <span
+          class="font-outfit text-3xl font-extrabold bg-gradient-to-br from-white via-white to-[#A855F7] bg-clip-text text-transparent tracking-tighter relative inline-block transition-transform duration-300 hover:scale-105 cursor-pointer">
+          SN<span class="text-[#38BDF8]">.</span>
+        </span>
+      </div>
+      <ul class="nav-menu hidden md:flex list-none gap-8">
+        <li class="nav-item">
+          <a href="#home"
+            class="nav-link text-sub font-inter font-medium text-[0.95rem] tracking-wide relative transition-colors duration-300 py-2 hover:text-main group">
+            Home
+            <span
+              class="absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-[#A855F7] to-[#38BDF8] rounded-full scale-x-0 transition-transform duration-300 origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#about"
+            class="nav-link text-sub font-inter font-medium text-[0.95rem] tracking-wide relative transition-colors duration-300 py-2 hover:text-main group">
+            About
+            <span
+              class="absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-[#A855F7] to-[#38BDF8] rounded-full scale-x-0 transition-transform duration-300 origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#projects"
+            class="nav-link text-sub font-inter font-medium text-[0.95rem] tracking-wide relative transition-colors duration-300 py-2 hover:text-main group">
+            Projects
+            <span
+              class="absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-[#A855F7] to-[#38BDF8] rounded-full scale-x-0 transition-transform duration-300 origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#skills"
+            class="nav-link text-sub font-inter font-medium text-[0.95rem] tracking-wide relative transition-colors duration-300 py-2 hover:text-main group">
+            Skills
+            <span
+              class="absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-[#A855F7] to-[#38BDF8] rounded-full scale-x-0 transition-transform duration-300 origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="resume.txt" target="_blank"
+            class="nav-link text-sub font-inter font-medium text-[0.95rem] tracking-wide relative transition-colors duration-300 py-2 hover:text-main group">
+            Resume
+            <span
+              class="absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-[#A855F7] to-[#38BDF8] rounded-full scale-x-0 transition-transform duration-300 origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="#contact"
+            class="nav-link text-sub font-inter font-medium text-[0.95rem] tracking-wide relative transition-colors duration-300 py-2 hover:text-main group">
+            Contact
+            <span
+              class="absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-[#A855F7] to-[#38BDF8] rounded-full scale-x-0 transition-transform duration-300 origin-right group-hover:scale-x-100 group-hover:origin-left"></span>
+          </a>
+        </li>
+      </ul>
+      <div class="hamburger md:hidden flex flex-col cursor-pointer gap-1.5">
+        <span class="bar w-[25px] h-[2px] bg-white transition-all duration-300 rounded-[2px]"></span>
+        <span class="bar w-[25px] h-[2px] bg-white transition-all duration-300 rounded-[2px]"></span>
+        <span class="bar w-[25px] h-[2px] bg-white transition-all duration-300 rounded-[2px]"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home"
+    class="min-h-screen flex items-center relative pt-20 overflow-hidden 
+      before:content-[''] before:absolute before:-top-[20%] before:-right-[10%] before:w-[600px] before:h-[600px] before:bg-[radial-gradient(circle,rgba(168,85,247,0.2)_0%,transparent_60%)] before:blur-[80px] before:rounded-full before:-z-10">
+    <div
+      class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-12 lg:gap-16 items-center w-full z-10 relative">
+      <div class="text-main lg:order-none order-2 text-center lg:text-left">
+        <div
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-6 shadow-[0_4px_15px_rgba(0,0,0,0.1)]">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="text-[0.9rem] text-sub font-medium tracking-wide">Available for Freelance</span>
+        </div>
+
+        <h1
+          class="font-outfit text-5xl md:text-6xl lg:text-[5.5rem] font-extrabold mb-4 leading-[1.05] text-main tracking-[-2px]">
+          Hi, I'm <br />
+          <span class="bg-gradient-to-r from-[#A855F7] via-[#EC4899] to-[#38BDF8] bg-clip-text text-transparent">Shree
+            Nantheeshwaran</span>
+        </h1>
+
+        <p
+          class="text-[1.4rem] md:text-[1.75rem] text-sub mb-6 font-medium tracking-tighter flex items-center justify-center lg:justify-start gap-2 h-10">
+          <span class="typing-text text-main"></span>
+        </p>
+
+        <p
+          class="text-[1.1rem] md:text-[1.15rem] text-dim mb-10 leading-[1.7] max-w-[540px] mx-auto lg:mx-0 font-medium">
+          M.Sc. Software Systems student crafting modern, responsive, and intelligent applications from web to AI
+          solutions.
+        </p>
+
+        <div class="flex flex-wrap gap-5 justify-center lg:justify-start">
+          <a href="#projects" class="py-3.5 px-8 rounded-xl text-white font-semibold text-[1.05rem] transition-all duration-300 ease-out cursor-pointer inline-flex items-center justify-center gap-2 group
+              bg-gradient-to-br from-[#A855F7] to-[#EC4899] shadow-[0_10px_25px_rgba(168,85,247,0.4)]
+              hover:-translate-y-1 hover:shadow-[0_15px_35px_rgba(168,85,247,0.6)]">
+            <span>View My Work</span>
+            <i class="fas fa-arrow-right transition-transform duration-300 group-hover:translate-x-1"></i>
+          </a>
+
+          <a href="#contact"
+            class="py-3.5 px-8 rounded-xl text-main font-semibold text-[1.05rem] transition-all duration-300 ease-out cursor-pointer inline-flex items-center justify-center gap-2 group
+              bg-glass border border-edge backdrop-blur-md shadow-lg
+              hover:bg-white/10 hover:border-[#38BDF8] hover:-translate-y-1 hover:shadow-[0_15px_35px_rgba(56,189,248,0.2)]">
+            <span>Get In Touch</span>
+          </a>
+        </div>
+      </div>
+      <div class="flex justify-center items-center relative lg:order-none order-1 mb-5 lg:mb-0">
+        <div class="relative w-full max-w-[420px] aspect-square flex justify-center items-center z-[2] animate-[float-gentle_6s_ease-in-out_infinite] group
+            before:content-[''] before:absolute before:-inset-[3px] before:rounded-full before:bg-[conic-gradient(from_0deg,transparent_0%,var(--primary-color)_20%,var(--secondary-color)_50%,var(--primary-color)_80%,transparent_100%)] before:z-[1] before:animate-[spin-slow_8s_linear_infinite] before:[mask:radial-gradient(farthest-side,transparent_calc(100%-3px),black_calc(100%-3px))]
+            after:content-[''] after:absolute after:inset-0 after:rounded-full after:bg-transparent after:border after:border-[rgba(168,85,247,0.3)] after:shadow-[0_0_50px_rgba(168,85,247,0.2)] after:z-0 after:animate-[pulse-ring_4s_ease-in-out_infinite_alternate]
+            hover:before:[animation-duration:4s] hover:before:brightness-150">
+          <img src="photo.jpg" alt="Shree Nantheeshwaran S"
+            class="w-full h-full rounded-full object-cover object-top border-2 border-edge relative z-[2] shadow-lg transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]
+              group-hover:scale-[1.02] group-hover:shadow-[0_0_0_4px_var(--bg-primary),0_20px_60px_rgba(168,85,247,0.4)] group-hover:border-white/30">
+          <div
+            class="hero-glow absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-[radial-gradient(circle,rgba(168,85,247,0.15)_0%,transparent_70%)] blur-[60px] z-0 pointer-events-none">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="absolute bottom-10 left-1/2 -translate-x-1/2 text-slate-400 text-2xl animate-[bounce_2s_infinite] cursor-pointer opacity-70 transition-opacity duration-300 hover:text-[#A855F7] hover:opacity-100">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-[140px] relative">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="text-center mb-20 z-10 relative">
+        <h2
+          class="font-outfit text-[3.5rem] font-bold mb-4 bg-gradient-to-br from-main to-sub bg-clip-text text-transparent relative inline-block">
+          About Me</h2>
+        <p class="text-[1.1rem] text-[#A855F7] font-medium tracking-wide uppercase">Get to know me better</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center z-10 relative">
+        <!-- Text Content -->
+        <div
+          class="bg-glass backdrop-blur-[16px] border border-edge p-8 md:p-10 rounded-3xl shadow-lg h-full flex flex-col justify-center">
+          <h3 class="text-2xl font-outfit font-bold text-main mb-6 flex items-center gap-3">
+            <i class="fas fa-terminal text-[#A855F7] text-xl"></i> Who I Am
+          </h3>
+          <p class="text-[1.1rem] leading-[1.8] text-sub mb-6">
+            Hi, I'm <span class="text-main font-semibold">Shree Nantheeshwaran S</span>, a passionate M.Sc. Software
+            Systems (CT-PG) student at Kongu Engineering College. I enjoy building innovative projects that solve
+            real-world problems, from healthcare apps to intelligent security systems.
+          </p>
+          <p class="text-[1.1rem] leading-[1.8] text-sub">
+            Curious and adaptive, I focus on designing practical solutions and responsive applications, aiming to grow
+            into a versatile software engineer contributing to impactful projects.
+          </p>
+        </div>
+
+        <!-- Highlights -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 h-full">
+          <div
+            class="bg-panel border border-edge p-6 rounded-2xl flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+            <i class="fas fa-laptop-code text-3xl text-[#38BDF8] mb-4"></i>
+            <h4 class="text-main font-outfit font-bold text-lg mb-2">Development</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">Experience in Python, Data Structures & Algorithms, and
+              modern Web Development (HTML, CSS, JS).</p>
+          </div>
+          <div
+            class="bg-panel border border-edge p-6 rounded-2xl flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+            <i class="fas fa-cogs text-3xl text-[#EC4899] mb-4"></i>
+            <h4 class="text-main font-outfit font-bold text-lg mb-2">Core Skills</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">Solid foundation in C and C++, focusing on efficient
+              problem-solving and logic building.</p>
+          </div>
+          <div
+            class="bg-panel border border-edge p-6 rounded-2xl flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+            <i class="fas fa-briefcase text-3xl text-[#A855F7] mb-4"></i>
+            <h4 class="text-main font-outfit font-bold text-lg mb-2">Freelancing</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">Applying skills creatively to independent web and software
+              projects for real clients.</p>
+          </div>
+          <div
+            class="bg-panel border border-edge p-6 rounded-2xl flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+            <i class="fas fa-trophy text-3xl text-emerald-400 mb-4"></i>
+            <h4 class="text-main font-outfit font-bold text-lg mb-2">Achievements</h4>
+            <p class="text-dim text-sm leading-relaxed">First Place Winner in a creative Poster Making competition
+              at Kongu Engineering College.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-[140px] bg-page relative z-10">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2
+          class="font-outfit text-[3.5rem] font-bold mb-4 bg-gradient-to-br from-main to-sub bg-clip-text text-transparent relative inline-block">
+          Education</h2>
+        <p class="text-[1.1rem] text-[#A855F7] font-medium tracking-wide uppercase">My academic journey</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] gap-8 md:gap-0 relative max-w-[1000px] mx-auto z-10">
+        <!-- Timeline Line -->
+        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-border-main -translate-x-1/2 rounded-full">
+        </div>
+
+        <!-- Item 1 (Right Aligned on Desktop) -->
+        <div class="md:col-start-3 md:col-end-4 relative pl-8 md:pl-12 py-6">
+          <!-- Timeline Dot -->
+          <div
+            class="absolute left-[3px] md:-left-[24px] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#38BDF8] shadow-[0_0_15px_#38BDF8] z-10 hidden md:block">
+          </div>
+          <!-- Mobile Timeline Line -->
+          <div class="absolute left-0 top-0 bottom-0 w-1 bg-white/10 rounded-full md:hidden"></div>
+          <div
+            class="absolute left-[-6px] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#38BDF8] shadow-[0_0_15px_#38BDF8] z-10 md:hidden">
+          </div>
+
+          <div
+            class="bg-panel backdrop-blur-[16px] p-8 rounded-3xl border border-edge shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-[#38BDF8] hover:shadow-[0_10px_30px_rgba(56,189,248,0.2)]">
+            <span class="text-[#38BDF8] font-bold tracking-wider text-sm mb-2 block uppercase">2024 - 2029</span>
+            <h3 class="text-xl font-outfit font-bold text-main mb-2">M.Sc. Software Systems (5-year integrated)</h3>
+            <h4 class="text-[0.95rem] text-sub mb-4 font-medium flex items-center gap-2">
+              <i class="fas fa-university text-[#38BDF8]"></i> Kongu Engineering College
+            </h4>
+            <p class="text-dim text-[0.95rem] leading-[1.7]">
+              Gaining a strong foundation in programming, data structures, and real-world project development like the
+              Smart Heartbeat Tracker App and Blood Bank Management System.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 (Left Aligned on Desktop) -->
+        <div class="md:col-start-1 md:col-end-2 relative pr-8 md:pr-12 py-6 text-left md:text-right">
+          <!-- Timeline Dot -->
+          <div
+            class="absolute right-[3px] md:-right-[24px] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#A855F7] shadow-[0_0_15px_#A855F7] z-10 hidden md:block">
+          </div>
+          <!-- Mobile Timeline Line -->
+          <div class="absolute left-0 top-0 bottom-0 w-1 bg-border-main rounded-full md:hidden"></div>
+          <div
+            class="absolute left-[-6px] top-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-[#A855F7] shadow-[0_0_15px_#A855F7] z-10 md:hidden">
+          </div>
+
+          <div
+            class="bg-panel backdrop-blur-[16px] p-8 rounded-3xl border border-edge shadow-lg transition-all duration-300 hover:-translate-y-2 hover:border-[#A855F7] hover:shadow-[0_10px_30px_rgba(168,85,247,0.2)] ml-8 md:ml-0">
+            <span class="text-[#A855F7] font-bold tracking-wider text-sm mb-2 block uppercase">2022 - 2024</span>
+            <h3 class="text-xl font-outfit font-bold text-main mb-2">Higher Secondary (Biology Group)</h3>
+            <h4
+              class="text-[0.95rem] text-sub mb-4 font-medium flex items-center gap-2 justify-start md:justify-end">
+              <i class="fas fa-school text-[#A855F7]"></i> Sri Venkateshwara Vidhyalaya
+            </h4>
+            <p class="text-dim text-[0.95rem] leading-[1.7]">
+              Completed schooling from 1st to 12th grade. Actively participated in sports like football. Also completed
+              the 4th level Hindi exam.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-[140px] bg-surface">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div class="text-center mb-20">
+        <h2
+          class="font-outfit text-[3.5rem] font-bold mb-4 bg-gradient-to-br from-main to-sub bg-clip-text text-transparent relative inline-block">
+          Projects</h2>
+        <p class="text-[1.1rem] text-[#A855F7] font-medium tracking-wide uppercase">
+          Innovative solutions and real-world applications
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mt-[60px]">
+        <!-- Project 1 -->
+        <div
+          class="bg-panel border border-edge rounded-3xl p-8 flex flex-col relative overflow-hidden transition-all duration-[400ms] ease-[cubic-bezier(0.175,0.885,0.32,1.275)] backdrop-blur-md group hover:-translate-y-3 hover:shadow-lg">
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#A855F7]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+          </div>
+          <!-- Animated Border -->
+          <div
+            class="absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-transparent via-[#A855F7] to-transparent scale-x-0 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+
+          <div
+            class="w-16 h-16 bg-panel border border-edge rounded-2xl flex items-center justify-center text-[#A855F7] text-3xl mb-8 relative z-10 transition-all duration-500 group-hover:bg-[#A855F7]/20 group-hover:rotate-6 group-hover:scale-110">
+            <i class="fas fa-heartbeat drop-shadow-[0_0_10px_rgba(168,85,247,0.5)]"></i>
+          </div>
+
+          <div class="flex-1 flex flex-col relative z-10">
+            <h3
+              class="font-outfit text-2xl text-main font-bold mb-4 tracking-wide group-hover:text-[#A855F7] transition-colors duration-300">
+              Smart Heartbeat Tracker</h3>
+            <p class="text-sub text-[1.05rem] leading-[1.7] mb-8 flex-grow">
+              A mobile application that connects with smartwatches and Google Fit to monitor heart rate in real-time,
+              alerting users of abnormal readings and maintaining health records.
+            </p>
+
+            <div class="flex flex-wrap gap-2.5">
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">React
+                Native</span>
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">Google
+                Fit API</span>
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">Health
+                Tech</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div
+          class="bg-panel border border-edge rounded-3xl p-8 flex flex-col relative overflow-hidden transition-all duration-[400ms] ease-[cubic-bezier(0.175,0.885,0.32,1.275)] backdrop-blur-md group hover:-translate-y-3 hover:shadow-lg">
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#EC4899]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+          </div>
+          <!-- Animated Border -->
+          <div
+            class="absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-transparent via-[#EC4899] to-transparent scale-x-0 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+
+          <div
+            class="w-16 h-16 bg-panel border border-edge rounded-2xl flex items-center justify-center text-[#EC4899] text-3xl mb-8 relative z-10 transition-all duration-500 group-hover:bg-[#EC4899]/20 group-hover:rotate-6 group-hover:scale-110">
+            <i class="fas fa-tint drop-shadow-[0_0_10px_rgba(236,72,153,0.5)]"></i>
+          </div>
+
+          <div class="flex-1 flex flex-col relative z-10">
+            <h3
+              class="font-outfit text-2xl text-main font-bold mb-4 tracking-wide group-hover:text-[#EC4899] transition-colors duration-300">
+              Blood Bank System</h3>
+            <p class="text-sub text-[1.05rem] leading-[1.7] mb-8 flex-grow">
+              A web-based platform that manages donor registrations, blood availability, and emergency requests,
+              providing real-time updates to ensure timely access during crucial situations.
+            </p>
+
+            <div class="flex flex-wrap gap-2.5">
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">PHP</span>
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">MySQL</span>
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div
+          class="bg-panel border border-edge rounded-3xl p-8 flex flex-col relative overflow-hidden transition-all duration-[400ms] ease-[cubic-bezier(0.175,0.885,0.32,1.275)] backdrop-blur-md group hover:-translate-y-3 hover:shadow-lg">
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#38BDF8]/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+          </div>
+          <!-- Animated Border -->
+          <div
+            class="absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-transparent via-[#38BDF8] to-transparent scale-x-0 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+
+          <div
+            class="w-16 h-16 bg-panel border border-edge rounded-2xl flex items-center justify-center text-[#38BDF8] text-3xl mb-8 relative z-10 transition-all duration-500 group-hover:bg-[#38BDF8]/20 group-hover:rotate-6 group-hover:scale-110">
+            <i class="fas fa-shield-alt drop-shadow-[0_0_10px_rgba(56,189,248,0.5)]"></i>
+          </div>
+
+          <div class="flex-1 flex flex-col relative z-10">
+            <h3
+              class="font-outfit text-2xl text-main font-bold mb-4 tracking-wide group-hover:text-[#38BDF8] transition-colors duration-300">
+              Violence Detection System</h3>
+            <p class="text-sub text-[1.05rem] leading-[1.7] mb-8 flex-grow">
+              An intelligent AI-based security system designed to automatically monitor video streams and identify
+              violent behavior in real time using computer vision models.
+            </p>
+
+            <div class="flex flex-wrap gap-2.5">
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">Python</span>
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">YOLOv5</span>
+              <span
+                class="bg-[#38BDF8]/10 text-[#38BDF8] py-1.5 px-3.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#38BDF8]/20 transition-all duration-300 group-hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50">OpenCV</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills"
+    class="py-[140px] bg-surface relative overflow-hidden
+      before:content-[''] before:absolute before:top-[20%] before:-left-[10%] before:w-[500px] before:h-[500px] before:bg-[radial-gradient(circle,rgba(6,182,212,0.1)_0%,transparent_70%)] before:blur-[80px] before:z-0">
+    <div class="max-w-[1280px] mx-auto px-6 relative z-10">
+      <div class="text-center mb-20">
+        <h2
+          class="font-outfit text-[3.5rem] font-bold mb-4 bg-gradient-to-br from-main to-sub bg-clip-text text-transparent relative inline-block">
+          Skills</h2>
+        <p class="text-[1.1rem] text-[#A855F7] font-medium tracking-wide uppercase">Technologies and tools I work with
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-[60px] relative z-10">
+        <!-- Programming Languages -->
+        <div
+          class="bg-panel backdrop-blur-[16px] border border-edge p-10 rounded-[30px] transition-all duration-500 shadow-lg relative group overflow-hidden">
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#A855F7]/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+          </div>
+          <div
+            class="absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-transparent via-[#A855F7]/50 to-transparent scale-x-0 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+
+          <h3
+            class="text-main mb-8 text-2xl font-outfit font-bold flex items-center gap-4 pb-4 border-b border-edge relative z-10">
+            <div
+              class="w-12 h-12 rounded-xl bg-[#A855F7]/10 flex items-center justify-center text-[#A855F7] group-hover:bg-[#A855F7] group-hover:text-white transition-all duration-500 shadow-[0_0_15px_rgba(168,85,247,0.2)]">
+              <i class="fas fa-code text-xl"></i>
+            </div>
+            Programming Languages
+          </h3>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-5 relative z-10">
+            <!-- Skill Item -->
+            <div
+              class="bg-white/5 border border-white/10 rounded-2xl min-h-[120px] flex flex-col items-center justify-center p-6 transition-all duration-300 relative overflow-hidden group/item hover:-translate-y-2 hover:bg-white/10 hover:border-[#38BDF8] hover:shadow-[0_15px_30px_rgba(0,0,0,0.3)]">
+              <i
+                class="fab fa-cuttlefish text-[2.8em] mb-4 bg-gradient-to-b from-white to-slate-400 bg-clip-text text-transparent transition-all duration-300 group-hover/item:scale-110 group-hover/item:text-[#38BDF8] drop-shadow-sm group-hover/item:drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]"></i>
+              <span class="font-outfit font-bold text-[1.1rem] text-white tracking-wide">C</span>
+              <small class="block mt-2 text-xs text-slate-400 text-center font-medium opacity-80">Strong
+                foundation</small>
+            </div>
+            <!-- Skill Item -->
+            <div
+              class="bg-white/5 border border-white/10 rounded-2xl min-h-[120px] flex flex-col items-center justify-center p-6 transition-all duration-300 relative overflow-hidden group/item hover:-translate-y-2 hover:bg-white/10 hover:border-[#38BDF8] hover:shadow-[0_15px_30px_rgba(0,0,0,0.3)]">
+              <i
+                class="fas fa-plus text-[2.8em] mb-4 bg-gradient-to-b from-white to-slate-400 bg-clip-text text-transparent transition-all duration-300 group-hover/item:scale-110 group-hover/item:text-[#38BDF8] drop-shadow-sm group-hover/item:drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]"></i>
+              <span class="font-outfit font-bold text-[1.1rem] text-white tracking-wide">C++</span>
+              <small class="block mt-2 text-xs text-slate-400 text-center font-medium opacity-80">OOP & STL</small>
+            </div>
+            <!-- Skill Item -->
+            <div
+              class="bg-white/5 border border-white/10 rounded-2xl min-h-[120px] flex flex-col items-center justify-center p-6 transition-all duration-300 relative overflow-hidden group/item hover:-translate-y-2 hover:bg-white/10 hover:border-[#38BDF8] hover:shadow-[0_15px_30px_rgba(0,0,0,0.3)]">
+              <i
+                class="fab fa-python text-[2.8em] mb-4 bg-gradient-to-b from-white to-slate-400 bg-clip-text text-transparent transition-all duration-300 group-hover/item:scale-110 group-hover/item:text-[#38BDF8] drop-shadow-sm group-hover/item:drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]"></i>
+              <span class="font-outfit font-bold text-[1.1rem] text-white tracking-wide">Python</span>
+              <small class="block mt-2 text-xs text-slate-400 text-center font-medium opacity-80">Scripting & CV</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Development -->
+        <div
+          class="bg-[#111928]/75 backdrop-blur-[16px] border border-white/10 p-10 rounded-[30px] transition-all duration-500 shadow-lg relative group overflow-hidden">
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-[#EC4899]/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+          </div>
+          <div
+            class="absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-transparent via-[#EC4899]/50 to-transparent scale-x-0 transition-transform duration-500 group-hover:scale-x-100">
+          </div>
+
+          <h3
+            class="text-white mb-8 text-2xl font-outfit font-bold flex items-center gap-4 pb-4 border-b border-white/10 relative z-10">
+            <div
+              class="w-12 h-12 rounded-xl bg-[#EC4899]/10 flex items-center justify-center text-[#EC4899] group-hover:bg-[#EC4899] group-hover:text-white transition-all duration-500 shadow-[0_0_15px_rgba(236,72,153,0.2)]">
+              <i class="fas fa-globe text-xl"></i>
+            </div>
+            Web Development
+          </h3>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-5 relative z-10">
+            <!-- Skill Item -->
+            <div
+              class="bg-panel border border-edge rounded-2xl min-h-[120px] flex flex-col items-center justify-center p-6 transition-all duration-300 relative overflow-hidden group/item hover:-translate-y-2 hover:bg-white/10 hover:border-[#EC4899] hover:shadow-lg">
+              <i
+                class="fab fa-html5 text-[2.8em] mb-4 bg-gradient-to-b from-main to-text-dim bg-clip-text text-transparent transition-all duration-300 group-hover/item:scale-110 group-hover/item:text-[#EC4899] drop-shadow-sm group-hover/item:drop-shadow-[0_0_8px_rgba(236,72,153,0.5)]"></i>
+              <span class="font-outfit font-bold text-[1.1rem] text-main tracking-wide">HTML5</span>
+              <small class="block mt-2 text-xs text-dim text-center font-medium opacity-80">Semantic UI</small>
+            </div>
+            <!-- Skill Item -->
+            <div
+              class="bg-panel border border-edge rounded-2xl min-h-[120px] flex flex-col items-center justify-center p-6 transition-all duration-300 relative overflow-hidden group/item hover:-translate-y-2 hover:bg-white/10 hover:border-[#EC4899] hover:shadow-lg">
+              <i
+                class="fab fa-css3-alt text-[2.8em] mb-4 bg-gradient-to-b from-main to-text-dim bg-clip-text text-transparent transition-all duration-300 group-hover/item:scale-110 group-hover/item:text-[#EC4899] drop-shadow-sm group-hover/item:drop-shadow-[0_0_8px_rgba(236,72,153,0.5)]"></i>
+              <span class="font-outfit font-bold text-[1.1rem] text-main tracking-wide">CSS3</span>
+              <small class="block mt-2 text-xs text-dim text-center font-medium opacity-80">Styling &
+                Layouts</small>
+            </div>
+            <!-- Skill Item -->
+            <div
+              class="bg-panel border border-edge rounded-2xl min-h-[120px] flex flex-col items-center justify-center p-6 transition-all duration-300 relative overflow-hidden group/item hover:-translate-y-2 hover:bg-white/10 hover:border-[#EC4899] hover:shadow-lg">
+              <i
+                class="fab fa-js text-[2.8em] mb-4 bg-gradient-to-b from-main to-text-dim bg-clip-text text-transparent transition-all duration-300 group-hover/item:scale-110 group-hover/item:text-[#EC4899] drop-shadow-sm group-hover/item:drop-shadow-[0_0_8px_rgba(236,72,153,0.5)]"></i>
+              <span class="font-outfit font-bold text-[1.1rem] text-main tracking-wide">JavaScript</span>
+              <small class="block mt-2 text-xs text-dim text-center font-medium opacity-80">DOM & Logic</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact"
+    class="py-[140px] bg-surface relative overflow-hidden
+      before:content-[''] before:absolute before:bottom-0 before:right-0 before:w-[600px] before:h-[600px] before:bg-[radial-gradient(circle_at_bottom_right,rgba(168,85,247,0.1)_0%,transparent_60%)] before:pointer-events-none">
+    <div class="max-w-[1280px] mx-auto px-6 relative z-10">
+      <div class="text-center mb-20">
+        <h2
+          class="font-outfit text-[3.5rem] font-bold mb-4 bg-gradient-to-br from-main to-sub bg-clip-text text-transparent relative inline-block">
+          Get In Touch</h2>
+        <p class="text-[1.1rem] text-[#A855F7] font-medium tracking-wide uppercase">Let's connect and collaborate</p>
+      </div>
+      <div class="flex justify-center mt-[60px] relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-[900px]">
+          <div
+            class="flex items-start gap-5 p-8 bg-panel backdrop-blur-[16px] border border-edge rounded-3xl transition-all duration-400 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] group hover:-translate-y-2 hover:border-[#38BDF8] hover:shadow-lg relative overflow-hidden">
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-[#38BDF8]/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+            </div>
+            <div
+              class="w-[60px] h-[60px] bg-[#38BDF8]/10 rounded-2xl flex items-center justify-center text-[#38BDF8] text-2xl shrink-0 transition-all duration-500 group-hover:bg-[#38BDF8] group-hover:text-white group-hover:scale-110 group-hover:rotate-6 shadow-[0_0_15px_rgba(56,189,248,0.2)] relative z-10">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="relative z-10">
+              <h4
+                class="font-outfit text-main text-[1.3rem] mb-2 font-bold group-hover:text-[#38BDF8] transition-colors duration-300">
+                Email</h4>
+              <p class="text-dim text-base leading-relaxed select-all">shreenanthi17@gmail.com</p>
+            </div>
+          </div>
+
+          <div
+            class="flex items-start gap-5 p-8 bg-panel backdrop-blur-[16px] border border-edge rounded-3xl transition-all duration-400 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] group hover:-translate-y-2 hover:border-[#EC4899] hover:shadow-lg relative overflow-hidden">
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-[#EC4899]/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+            </div>
+            <div
+              class="w-[60px] h-[60px] bg-[#EC4899]/10 rounded-2xl flex items-center justify-center text-[#EC4899] text-2xl shrink-0 transition-all duration-500 group-hover:bg-[#EC4899] group-hover:text-white group-hover:scale-110 group-hover:-rotate-6 shadow-[0_0_15px_rgba(236,72,153,0.2)] relative z-10">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="relative z-10">
+              <h4
+                class="font-outfit text-main text-[1.3rem] mb-2 font-bold group-hover:text-[#EC4899] transition-colors duration-300">
+                Phone</h4>
+              <p class="text-dim text-base leading-relaxed select-all">+91 8807916967</p>
+            </div>
+          </div>
+
+          <div
+            class="flex items-start gap-5 p-8 bg-panel backdrop-blur-[16px] border border-edge rounded-3xl transition-all duration-400 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] group hover:-translate-y-2 hover:border-[#A855F7] hover:shadow-lg md:col-span-2 relative overflow-hidden text-center md:text-left md:flex-row flex-col items-center md:items-start">
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-[#A855F7]/5 via-transparent to-[#EC4899]/5 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+            </div>
+            <div
+              class="w-[60px] h-[60px] bg-gradient-to-br from-[#A855F7] to-[#EC4899] rounded-2xl flex items-center justify-center text-white text-2xl shrink-0 transition-all duration-500 group-hover:scale-110 shadow-[0_10px_20px_rgba(168,85,247,0.4)] relative z-10 mb-4 md:mb-0">
+              <i class="fas fa-download"></i>
+            </div>
+            <div
+              class="relative z-10 flex-1 flex flex-col md:flex-row items-center md:items-start justify-between w-full">
+              <div class="mb-5 md:mb-0">
+                <h4 class="font-outfit text-main text-[1.4rem] mb-2 font-bold tracking-wide">Resume</h4>
+                <p class="text-dim text-[1.05rem] leading-relaxed">Download my complete professional resume</p>
+              </div>
+              <a href="resume.txt" download
+                class="inline-flex items-center gap-3 py-3.5 px-7 bg-glass border border-edge text-main no-underline rounded-xl font-semibold transition-all duration-300 text-[1rem] hover:bg-white/20 hover:-translate-y-1 hover:shadow-lg group/btn whitespace-nowrap">
+                <i
+                  class="fas fa-file-pdf text-[#EC4899] transition-transform duration-300 group-hover/btn:-translate-y-1"></i>
+                Download (TXT)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-start gap-5 mt-[30px] py-5 md:justify-center">
+        <a href="https://www.linkedin.com/in/shree26" target="_blank" rel="noopener noreferrer"
+          class="w-12 h-12 bg-white/5 rounded-xl inline-flex items-center justify-center text-slate-400 no-underline text-xl transition-all duration-300 border border-white/10 hover:bg-white/5 hover:text-[#A855F7] hover:-translate-y-1 hover:border-[#A855F7] hover:shadow-[0_5px_15px_rgba(0,0,0,0.3)]"
+          title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://github.com/shree-nantheesh" target="_blank" rel="noopener noreferrer"
+          class="w-12 h-12 bg-white/5 rounded-xl inline-flex items-center justify-center text-slate-400 no-underline text-xl transition-all duration-300 border border-white/10 hover:bg-white/5 hover:text-[#A855F7] hover:-translate-y-1 hover:border-[#A855F7] hover:shadow-[0_5px_15px_rgba(0,0,0,0.3)]"
+          title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/alone_wolf_.__" target="_blank" rel="noopener noreferrer"
+          class="w-12 h-12 bg-white/5 rounded-xl inline-flex items-center justify-center text-slate-400 no-underline text-xl transition-all duration-300 border border-white/10 hover:bg-white/5 hover:text-[#A855F7] hover:-translate-y-1 hover:border-[#A855F7] hover:shadow-[0_5px_15px_rgba(0,0,0,0.3)]"
+          title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-page py-[60px] pb-10 border-t border-edge text-center">
+    <div class="max-w-[1280px] mx-auto px-6">
+      <div>
+        <p class="text-dim mb-3 text-[0.95rem]">&copy; 2024 Shree Nantheeshwaran S. All rights reserved.</p>
+        <p class="text-dim mb-3 text-[0.95rem]">
+          Designed and developed with <i class="fas fa-heart text-[#ef4444] animate-[pulse_2s_infinite]"></i> by Shree
+          Nantheeshwaran S
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
